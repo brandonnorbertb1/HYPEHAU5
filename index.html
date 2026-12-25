@@ -41,12 +41,18 @@ nav {
   align-items:center;
   justify-content:space-between;
 }
-.logo {
-  font-size:24px;
-  font-weight:900;
-  letter-spacing:2px;
+.brand-logo {
+  display:flex;
+  align-items:center;
+  line-height:0;
 }
-.logo span {color:var(--red)}
+.brand-logo img {
+  display:block;
+  width:220px;
+  height:auto;
+  max-height:58px;
+  object-fit:contain;
+}
 .links {
   display:flex;
   gap:20px;
@@ -196,7 +202,10 @@ footer {
 
 @media(max-width:700px) {
   .links {gap:10px;font-size:9px}
-  .logo {font-size:19px}
+  .brand-logo img {
+  width:150px;
+  max-height:48px;
+}
   .hero {min-height:540px}
   h1 {letter-spacing:-4px}
   .cards {grid-template-columns:1fr}
@@ -212,7 +221,9 @@ footer {
 <header>
 <div class="wrap">
 <nav>
-<a class="logo" href="#">HYPEHAU<span>5</span>®</a>
+<a class="logo brand-logo" href="#">
+  <img src="hypehau5-logo.png" alt="HYPEHAU5®">
+</a>
 <div class="links">
 <a href="#about">About</a>
 <a href="#events">Events</a>
