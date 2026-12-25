@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>HYPEHAU5® | Events • Merchandise • Experiences</title>
+<meta name="description" content="HYPEHAU5 — Events, merchandise and experiences.">
+
+<style>
+:root {
+  --black:#080808;
+  --white:#f7f7f7;
+  --red:#e32636;
+  --grey:#aaaaaa;
+  --line:#292929;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.wrap {width:min(1100px,90%);margin:auto}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#080808f2;
+  border-bottom:1px solid var(--line);
+}
+nav {
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo {
+  font-size:24px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.logo span {color:var(--red)}
+.links {
+  display:flex;
+  gap:20px;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.links a:hover {color:var(--red)}
+
+.hero {
+  min-height:620px;
+  display:flex;
+  align-items:center;
+  background:
+  radial-gradient(ellipse at 85% 40%,#421018 0%,#18090c 28%,#080808 65%);
+  position:relative;
+}
+.hero-content {padding:90px 0;max-width:750px}
+.eyebrow {
+  color:var(--red);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+h1 {
+  font-size:clamp(65px,13vw,125px);
+  line-height:.88;
+  letter-spacing:-7px;
+  font-weight:900;
+  font-style:italic;
+  margin:25px 0;
+}
+h1 span {color:var(--red)}
+.hero p {
+  color:#cccccc;
+  font-size:17px;
+  max-width:500px;
+}
+.buttons {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+.btn {
+  display:inline-block;
+  padding:14px 22px;
+  border:1px solid var(--red);
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+.btn.red {
+  background:var(--red);
+  color:white;
+}
+.btn:hover {opacity:.8}
+
+.ticker {
+  padding:17px 10px;
+  text-align:center;
+  color:var(--red);
+  border-block:1px solid var(--line);
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+section {padding:85px 0}
+.heading {
+  font-size:clamp(38px,7vw,65px);
+  line-height:1;
+  letter-spacing:-3px;
+  margin:12px 0 25px;
+}
+.intro {color:var(--grey);max-width:500px}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  margin-top:35px;
+}
+.card {
+  min-height:270px;
+  padding:27px;
+  background:linear-gradient(145deg,#202020,#101010);
+  border:1px solid #333;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.card small {
+  color:var(--red);
+  letter-spacing:2px;
+  font-weight:bold;
+}
+.card h3 {
+  font-size:28px;
+  line-height:1.1;
+  margin-bottom:10px;
+}
+.card p {color:var(--grey);font-size:14px}
+.arrow {color:var(--red);font-size:25px}
+
+.about {
+  background:#111;
+  border-block:1px solid var(--line);
+}
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.statement {
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.15;
+  font-weight:900;
+  letter-spacing:-2px;
+}
+.statement span {color:var(--red)}
+.about-copy {color:var(--grey)}
+
+.contact {
+  text-align:center;
+  background:radial-gradient(ellipse at 50% 100%,#401018,#080808 65%);
+}
+.contact .heading {max-width:750px;margin:15px auto}
+.contact p {color:var(--grey);max-width:500px;margin:20px auto}
+.contact .buttons {justify-content:center}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:25px 0;
+  color:#888;
+  font-size:11px;
+  letter-spacing:1px;
+}
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+@media(max-width:700px) {
+  .links {gap:10px;font-size:9px}
+  .logo {font-size:19px}
+  .hero {min-height:540px}
+  h1 {letter-spacing:-4px}
+  .cards {grid-template-columns:1fr}
+  .card {min-height:220px}
+  .about-grid {grid-template-columns:1fr;gap:20px}
+  section {padding:65px 0}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="wrap">
+<nav>
+<a class="logo" href="#">HYPEHAU<span>5</span>®</a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#events">Events</a>
+<a href="#merch">Merch</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="wrap">
+<div class="hero-content">
+<div class="eyebrow">
+Events / Merchandise / Experiences
+</div>
+<h1>MAKE<br>IT <span>HYPE.</span></h1>
+<p>
+We bring people together through memorable experiences,
+bold merchandise and events worth showing up for.
+</p>
+<div class="buttons">
+<a class="btn red" href="#events">Explore</a>
+<a class="btn" href="#contact">Work With Us</a>
+</div>
+</div>
+</div>
+</section>
+
+<div class="ticker">
+GOOD PEOPLE • GOOD ENERGY • UNFORGETTABLE EXPERIENCES
+</div>
+
+<section id="events">
+<div class="wrap">
+<div class="eyebrow">01 / WHAT WE DO</div>
+<h2 class="heading">Bring the<br>good times.</h2>
+<p class="intro">
+From the first idea to the final encore,
+HYPEHAU5 is about creating moments people remember.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<small>01 — EVENTS</small>
+<div>
+<h3>Experiences<br>that connect.</h3>
+<p>Camping, off-road adventures, jungle trekking,
+pickleball and lifestyle gatherings.</p>
+</div>
+<div class="arrow">↗</div>
+</div>
+
+<div class="card" id="merch">
+<small>02 — MERCHANDISE</small>
+<div>
+<h3>Wear the<br>energy.</h3>
+<p>Apparel, branded merchandise and lifestyle
+essentials made to represent the moment.</p>
+</div>
+<div class="arrow">↗</div>
+</div>
+
+<div class="card">
+<small>03 — EVENT SERVICES</small>
+<div>
+<h3>From plan<br>to party.</h3>
+<p>Event planning, venue sourcing, F&B, music,
+emcee, setup and event coordination.</p>
+</div>
+<div class="arrow">↗</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div>
+<div class="eyebrow">02 / OUR STORY</div>
+<div class="statement">
+Not just an event.<br>
+Not just a product.<br>
+<span>A reason to come together.</span>
+</div>
+</div>
+<div class="about-copy">
+<p>
+HYPEHAU5 is a lifestyle and experiences brand
+built around community, creativity and good energy.
+</p>
+<p>
+We create opportunities for people to step out,
+connect, explore and make memories.
+Whether it is an outdoor adventure, a social gathering
+or merchandise that brings a community together,
+we believe the details make the experience.
+</p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">03 / LET'S MAKE IT HAPPEN</div>
+<h2 class="heading">
+Got an idea?<br>
+<span style="color:var(--red)">Let's bring it to life.</span>
+</h2>
+<p>
+Planning an event, looking for merchandise
+or interested in collaborating?
+Get in touch with HYPEHAU5.
+</p>
+<div class="buttons">
+<a class="btn red" href="mailto:hello@hypehau5.com">
+Contact HYPEHAU5
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap footer-inner">
+<span>© 2026 HYPEHAU5®. ALL RIGHTS RESERVED.</span>
+<span>EVENTS | MERCHANDISE | EXPERIENCES</span>
+</div>
+</footer>
+
+</body>
+</html>
